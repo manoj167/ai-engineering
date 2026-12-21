@@ -9,7 +9,7 @@ I'm Manoj. I'm learning AI engineering to build AI automations that help busines
 - `inventory.py` – a shop inventory built with classes and objects
 
 ## What I've learned
-- Week 1: basics variables, types, strings, conditionals
-- Week 2: lists,functions
-- Week 3: file handling , error handling
+- Week 1: basics variables, types, strings, conditionals, loops
+- Week 2: lists,functions,dictinories
+- Week 3: file handling , error handling, modules + csv
 - Week 4: classes and objects , git and git hub currently learning
