@@ -1,9 +1,14 @@
 import json
 
-def save_booking(name, time):
-    with open("bookings.json", "r") as f:
-        bookings = json.load(f)
+def load_bookings():
+    try:
+        with open("bookings.json", "r") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return []
 
+def save_booking(name, time):
+    bookings = load_bookings()
     bookings.append({"name" : name, "time" : time})
 
     with open("bookings.json","w") as f:

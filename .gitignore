@@ -1,2 +1,4 @@
 __pycache__/
 .env
+bookings.json
+bookings_old.json
