@@ -45,6 +45,6 @@ else:
         else:
             save_customer(customer)
             print(f"Saved: {customer["name"]} - {customer["city"]}")
-        total_customers = load_customers()
-        print(f"Total customers: {len(total_customers)}")
+    total_customers = load_customers()
+    print(f"Total customers: {len(total_customers)}")
 
