@@ -3,3 +3,4 @@ __pycache__/
 bookings.json
 bookings_old.json
 customers.json
+salon.db
